@@ -1,0 +1,12 @@
+{
+  "name": "trust-tier",
+  "owner": { "name": "keystrokemcdk-dotcom" },
+  "description": "Trust tier-klip til FreakyVille NPrison",
+  "plugins": [
+    {
+      "name": "trust-tier",
+      "source": "./",
+      "description": "Klip FreakyVille NPrison-optagelser til YouTube-videoer med Trade/MM-tekst, værdi og klips-liste. Uofficielt."
+    }
+  ]
+}
